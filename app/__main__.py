@@ -5,14 +5,14 @@ from aiogram import Bot
 from aiogram.exceptions import TelegramAPIError
 from aiogram.utils.token import TokenValidationError
 
+from .auction import AuctionStore
 from .bot import build_dispatcher
 from .config import ConfigError, Settings
-from .llm import build_summarizer
 
 
 async def main():
     settings = Settings.load()
-    dispatcher = build_dispatcher(settings.allowed_id, build_summarizer(settings))
+    dispatcher = build_dispatcher(settings.allowed_id, AuctionStore(settings.database_path))
     async with Bot(settings.token) as bot:
         await dispatcher.start_polling(bot)
 
