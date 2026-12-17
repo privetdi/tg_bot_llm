@@ -20,7 +20,11 @@ cp .env.example .env
 Запуск: `python -m app`. Логи выводятся в терминал. Для остановки нажмите Ctrl+C. Для перезапуска повторите команду. Одновременно запускайте только один экземпляр с одним токеном.
 
 - [ТЗ](docs/requirements.md)
+- [RoadMap](docs/roadmap.md)
+- [Архитектура](docs/architecture.md)
 - [Инструкция пользователя](docs/user.md)
+- [Инструкция ИТ-поддержки](docs/support.md)
+- [Инструкция разработчика](docs/developer.md)
 - [Промпты](docs/prompts.pdf)
 
 При разработке использовался Codex.
